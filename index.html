@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linaw for Windows</title>
+<meta name="description" content="Lowers fan and room noise from your microphone before a call. Runs on your own PC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b6352'/%3E%3Cpath d='M27 40v20M50 26v48M73 40v20' stroke='white' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root { --ink:#17211e; --quiet:#4d5a55; --line:#c4cec9; --accent:#0b6352; --paper:#f4f6f5; --band:#cfe9dd; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif; }
+  header { background:var(--band); padding:72px 24px 64px; }
+  .in { max-width:680px; margin:0 auto; }
+  h1 { font-size:clamp(2.2rem,7vw,3.4rem); line-height:1.1; margin:0 0 16px; letter-spacing:-.02em; text-wrap:balance; }
+  h2 { font-size:1.3rem; margin:0 0 12px; }
+  p { margin:0 0 16px; max-width:60ch; }
+  header p { font-size:1.15rem; margin-bottom:28px; }
+  .get { display:inline-block; background:var(--accent); color:#fff; font-weight:600; text-decoration:none; padding:14px 24px; border-radius:8px; }
+  .get:hover { background:#084c3f; }
+  a { color:var(--accent); }
+  a:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+  .small { color:var(--quiet); font-size:.95rem; margin:14px 0 0; }
+  main.in { max-width:728px; padding:16px 24px 64px; }
+  section { padding:32px 0; border-bottom:1px solid var(--line); }
+  section:last-child { border:0; }
+  ol { margin:0; padding-left:1.3em; } li { margin-bottom:10px; padding-left:.3em; }
+</style>
+</head>
+<body>
+<header><div class="in">
+  <h1>Leave the fan on. Let your voice through.</h1>
+  <p>Linaw lowers fan and room noise from your microphone before it reaches your call, class or recording.</p>
+  <a class="get" href="https://github.com/utena11/linaw/releases/latest/download/Linaw-win-Setup.exe">Download Linaw for Windows</a>
+  <p class="small">For 64-bit Windows 11. About 80 MB.</p>
+</div></header>
+<main class="in">
+  <section>
+    <h2>Set it up</h2>
+    <ol>
+      <li>Run the file you downloaded. Linaw isn't code-signed, so Windows may show a warning. Choose <b>More info</b>, then <b>Run anyway</b>, only if you got the file from this page.</li>
+      <li>Install <a href="https://vb-audio.com/Cable/">VB-CABLE</a>, a separate free driver, and restart the PC. It carries your voice from Linaw to other apps.</li>
+      <li>In Linaw, choose your microphone and press <b>Start</b>.</li>
+      <li>In your meeting app or OBS, choose <b>CABLE Output</b> as the microphone.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Updates</h2>
+    <p>Linaw tells you when a new version is out. Press Download, then Update and restart. You don't need to come back here, and your settings stay.</p>
+  </section>
+  <section>
+    <h2>Your voice stays on your PC</h2>
+    <p>Linaw filters audio on your own computer and never saves or uploads it. There is no account. It goes online only to look for and download updates, and you can turn the automatic check off.</p>
+    <p><a href="https://github.com/utena11/linaw/releases">All versions</a></p>
+  </section>
+</main>
+</body>
+</html>
